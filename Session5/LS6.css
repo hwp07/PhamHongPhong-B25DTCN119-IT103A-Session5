@@ -1,0 +1,13 @@
+* {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1, h2{
+    color: #1e90ff;
+}
+
+
+section:hover{
+    background-color:#e6f7ff;
+}
